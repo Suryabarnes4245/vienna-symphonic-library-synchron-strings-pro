@@ -74,3 +74,4 @@ Presets are stored in a product-specific folder, so they do not automatically ap
 Vienna Symphonic Library, Synchron, Synchron Stage Vienna, and Synchron Strings Pro are trademarks of Vienna Symphonic Library GmbH. Windows is a trademark of Microsoft Corporation. This page describes the Windows release of the library; sample content and licensing are provided by the vendor.
 
 <!-- m:22b975f233 -->
+
